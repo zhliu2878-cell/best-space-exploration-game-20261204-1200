@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Surveyor — chart the Veil Reach</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05060f; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; background: #05060f; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Starlight Surveyor: pilot the survey ship Kestrel, chart planets and anomalies in the Veil Reach"></canvas>
+<!-- Plain ES modules, served over HTTP by serve.ts and by the make.fun reviewer.
+     There is no bundling step, so the dossier lists each source module once. -->
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
